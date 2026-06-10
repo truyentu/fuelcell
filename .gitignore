@@ -1,26 +1,44 @@
 # Python
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
+*$py.class
+*.so
 *.egg-info/
 dist/
 build/
+*.egg
 
-# Large files (GitHub 100MB limit)
-*.zip
-fuel-cell-engine/data/synterra_repo/solid-state_dataset_20200713.json
-fuel-cell-engine/data/synterra_repo/_git_backup/
-fuel-cell-engine/data/gnome_data/stable_materials_summary.csv
-fuel-cell-engine/data/gnome_repo/_git_backup/
+# Virtual environments
+.venv/
+venv/
+env/
 
-# Environment
-.env
-*.log
+# Jupyter
+.ipynb_checkpoints/
 
 # IDE
 .vscode/
 .idea/
 
-# Compute outputs
-rnd/compute/
+# OS
+Thumbs.db
+.DS_Store
+
+# Environment
+.env
+.env.local
+
+# Large data (download separately)
+fuel-cell-engine/data/synterra_repo/
+fuel-cell-engine/data/gnome_data/
+fuel-cell-engine/data/gnome_repo/
+
+# Model files
+*.model
+*.pack
+
+# Debug output
 debug_output/
+
+# Logs
+*.log
